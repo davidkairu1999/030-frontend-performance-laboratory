@@ -13,3 +13,7 @@ Actual screenshots: [mobile 375](screenshots/lab-375.png), [tablet 768](screensh
 [Recorded browser benchmark sample](benchmark-sample.json) includes 20 samples per strategy after two warmups, a 500-record dataset and a 1440×1000 viewport. Its reported user agent comes from Playwright's Desktop Chrome device profile; the local host was macOS ARM64. The sample was collected during automated QA and is not a controlled production performance study. Run the protocol again on your own device; results will vary.
 
 A live HTTPS URL is added only after deployment and functional verification.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.

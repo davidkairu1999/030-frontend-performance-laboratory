@@ -39,3 +39,7 @@ Read [architecture](docs/architecture.md), [learning guide](docs/learning-guide.
 ## Measurement boundaries
 
 Timings span synchronous React updates and the next animation frame, including scheduling overhead. They are not CPU-only timings, INP, Lighthouse scores or statistically established production gains. Both strategies ship in one bundle; the payload table measures that actual shared build. The optimized view changes the number of visible rows, an explicit usability/DOM-budget trade-off. The recorded sample is a reproducibility artifact, not a general performance promise.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](docs/release.md). Application status is **Implemented**; personal learning remains pending.

@@ -23,3 +23,7 @@ Actual raw assets: JavaScript 232286 bytes and CSS 8595 bytes. Node gzip measure
 The fresh-mount paired benchmark retains all raw measurements in `benchmark-sample.json`. This one automated run does not establish a general improvement or statistical significance. See raw samples and methodology; concurrent system load and scheduling were not controlled as a laboratory experiment.
 
 Desktop/mobile screenshots were visually inspected. Automated axe scans support accessibility work but do not establish full WCAG conformance. Publication and matching workflow/live verification are recorded in the release checkpoint.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.
